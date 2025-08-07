@@ -1,0 +1,106 @@
+/* استایل‌های هدر */
+.header {
+    width: 100%;
+    background-color: #1E1E1E;
+    color: #FFD700;
+    padding: 1.5rem 2rem;
+    display: flex;
+    position: fixed;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    font-family: 'IRANSans', sans-serif;
+    margin-top: -190px;
+    
+    
+  }
+  
+  .logo_container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .logo {
+    font-size: 2rem;
+  }
+  
+  .title {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  .nav {
+    display: flex;
+    gap: 1.5rem;
+  }
+  
+  .nav_link {
+    color: #FFD700;
+    text-decoration: none;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+    margin-right: 50px;
+  }
+  
+  .nav_link:hover {
+    color: #ffffff;
+  }
+  
+  .auth-buttons {
+    display: flex;
+    gap: 1rem;
+  }
+  
+  .login_button {
+    background-color: transparent;
+    color: #FFD700;
+    border: 1px solid #FFD700;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  
+  .login_button:hover {
+    background-color: rgba(255, 215, 0, 0.1);
+  }
+  .active{
+    color: #d7ce22;
+    border-bottom: 1px solid #FFC600;
+  }
+  
+  .signup_button {
+    background-color: #FFD700;
+    color: #1E1E1E;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s;
+  }
+  
+  .signup_button:hover {
+    background-color: #FFC600;
+  }
+  
+  /* استایل‌های ریسپانسیو */
+  @media (max-width: 768px) {
+    .nav {
+      display: none;
+    }
+    
+    .auth-buttons {
+      margin-left: auto;
+    }
+  }

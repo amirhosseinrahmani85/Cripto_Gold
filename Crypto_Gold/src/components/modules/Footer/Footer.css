@@ -1,0 +1,120 @@
+/* Footer Styles */
+.footer {
+    width: 100%;
+    margin-top: 80px;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    padding: 40px 20px 20px;
+    font-family: 'IRANSans', sans-serif;
+    direction: ltr; /* Changed to LTR for English */
+  }
+  
+  .top-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #333;
+  }
+  
+  .footer-section {
+    width: 22%;
+    min-width: 200px;
+    margin-bottom: 20px;
+  }
+  
+  .footer-title {
+    color: #FFD700;
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+  
+  .footer-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .footer-link {
+    color: #ddd;
+    text-decoration: none;
+    display: block;
+    padding: 5px 0;
+    transition: 0.3s;
+    font-size: 14px;
+  }
+  
+  .footer-link:hover {
+    color: #FFD700;
+    padding-left: 5px; /* Changed from right to left */
+  }
+  
+  .social-icons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .social-link {
+    color: #ddd;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.3s;
+  }
+  
+  .social-link:hover {
+    color: #FFD700;
+  }
+  
+  .bottom-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 20px auto 0;
+    padding-top: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .copyright {
+    color: #999;
+    font-size: 14px;
+    margin: 10px 0;
+  }
+  
+  .trust-badges {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .badge {
+    background-color: #333;
+    color: #FFD700;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  
+  /* Responsive Styles */
+  @media (max-width: 768px) {
+    .footer-section {
+      width: 45%;
+    }
+    
+    .bottom-footer {
+      flex-direction: column;
+      text-align: center;
+      gap: 15px;
+    }
+    
+    .trust-badges {
+      justify-content: center;
+    }
+  }

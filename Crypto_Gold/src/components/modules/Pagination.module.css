@@ -1,0 +1,36 @@
+.container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0;
+   
+}
+.container button{
+    margin: 0 20px;
+    width: 70px;
+    height: 25px;
+    border-radius: 5px;
+    border: none;
+    color: #000;
+    background-color: #FFD700;
+    cursor: pointer;
+}
+.container p {
+    margin: 0 15px;
+    border: 0.8px solid #FFD700;
+    width: 18px;
+    text-align: center;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    
+}
+.disablad{
+    opacity: 0.5;
+    
+}
+.selected{
+    background-color: #FFD700;
+    color: #000;
+}
